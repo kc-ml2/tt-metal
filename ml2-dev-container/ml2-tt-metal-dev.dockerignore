@@ -1,0 +1,12 @@
+# Keep the TT-Metal checkout, local virtual environments, build outputs, model
+# weights, and caches out of this source-free development image context.
+**
+
+!ml2-dev-container/
+!ml2-dev-container/Dockerfile
+
+!install_dependencies.sh
+
+!tt_metal/
+!tt_metal/sfpi-info.sh
+!tt_metal/sfpi-version
